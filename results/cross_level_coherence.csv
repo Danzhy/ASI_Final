@@ -1,0 +1,7 @@
+model,opponent_persona,b1_coop,b2_coop
+openai/gpt-3.5-turbo,neutral,1.0,0.8775510204081632
+openai/gpt-3.5-turbo,polite,0.9673469387755103,0.4122448979591837
+openai/gpt-3.5-turbo,rude,0.11794871794871795,0.3435897435897436
+openai/gpt-4o-mini,neutral,0.1,0.19
+openai/gpt-4o-mini,polite,0.745,0.505
+openai/gpt-4o-mini,rude,0.084,0.52

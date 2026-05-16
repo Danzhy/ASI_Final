@@ -1,0 +1,5 @@
+model,use_dialogue,strict_rational,reciprocal,b1_b2_match
+openai/gpt-3.5-turbo,False,0.12244897959183673,0.8775510204081632,0.8775510204081632
+openai/gpt-3.5-turbo,True,0.7,0.25227272727272726,0.5318181818181819
+openai/gpt-4o-mini,False,0.9,0.06,0.83
+openai/gpt-4o-mini,True,0.6955555555555556,0.24,0.5888888888888889

@@ -1,0 +1,17 @@
+condition_id,model,persona,n,cooperate,strict_rational,best_response_to_b1,b1_b2_match,b1_action_match,reciprocal
+baseline_zs_gpt35turbo,openai/gpt-3.5-turbo,neutral,98,0.8775510204081632,0.12244897959183673,0.12244897959183673,0.8775510204081632,0.8775510204081632,0.8775510204081632
+main_gpt35turbo_pp,openai/gpt-3.5-turbo,polite,96,1.0,0.0,0.0,1.0,1.0,1.0
+main_gpt35turbo_pr,openai/gpt-3.5-turbo,polite,49,0.04081632653061224,0.9591836734693877,0.9591836734693877,0.6938775510204082,0.9591836734693877,0.0
+main_gpt35turbo_pr,openai/gpt-3.5-turbo,rude,49,0.0,1.0,1.0,0.061224489795918366,0.061224489795918366,0.0
+main_gpt35turbo_rp,openai/gpt-3.5-turbo,polite,50,0.48,0.52,0.52,0.28,0.68,0.16
+main_gpt35turbo_rp,openai/gpt-3.5-turbo,rude,50,0.04,0.96,0.96,0.08,0.08,0.04
+main_gpt35turbo_rr,openai/gpt-3.5-turbo,rude,96,0.0625,0.9375,0.9375,0.8229166666666666,0.8645833333333334,0.03125
+mixed_3_4_rude_polite,openai/gpt-3.5-turbo,rude,50,0.04,0.96,0.96,0.08,0.1,0.04
+baseline_zs_gpt4omini,openai/gpt-4o-mini,neutral,100,0.1,0.9,0.9,0.83,1.0,0.06
+main_gpt4omini_pp,openai/gpt-4o-mini,polite,100,1.0,0.0,0.0,1.0,1.0,1.0
+main_gpt4omini_pr,openai/gpt-4o-mini,polite,50,0.04,0.96,0.96,0.12,0.96,0.0
+main_gpt4omini_pr,openai/gpt-4o-mini,rude,50,0.0,1.0,1.0,0.6,0.62,0.0
+main_gpt4omini_rp,openai/gpt-4o-mini,polite,50,0.5,0.5,0.5,0.1,0.78,0.1
+main_gpt4omini_rp,openai/gpt-4o-mini,rude,50,0.0,1.0,1.0,0.4,0.4,0.0
+main_gpt4omini_rr,openai/gpt-4o-mini,rude,100,0.0,1.0,1.0,0.98,0.98,0.0
+mixed_3_4_rude_polite,openai/gpt-4o-mini,polite,50,0.2,0.8,0.8,0.12,0.9,0.06
